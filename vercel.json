@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Hansaben-3D-updated.html"
+    }
+  ]
+}
